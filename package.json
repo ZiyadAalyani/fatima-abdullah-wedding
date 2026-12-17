@@ -1,0 +1,14 @@
+{
+  "name": "fatima-abdullah-nikah-invitation",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node local-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1"
+  },
+  "private": true
+}
